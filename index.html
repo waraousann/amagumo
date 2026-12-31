@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="雨雲はVALORANTの構成評価、作戦、用語学習ができる無料Webアプリです。">
+  <meta name="theme-color" content="#dff3ff">
+  <title>雨雲 | VALORANT構成評価・作戦・用語学習</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <div class="sky" aria-hidden="true">
+    <span class="cloud cloud-a"></span>
+    <span class="cloud cloud-b"></span>
+    <span class="cloud cloud-c"></span>
+  </div>
+
+  <header class="site-header">
+    <button class="brand" type="button" data-view="home" aria-label="雨雲ホームへ">
+      <img src="icon.svg" alt="" width="46" height="46">
+      <span><strong>雨雲</strong><small>VALORANT companion</small></span>
+    </button>
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      <button type="button" data-view="home" aria-current="page">ホーム</button>
+      <button type="button" data-view="evaluate">構成評価</button>
+      <button type="button" data-view="strategy">作戦</button>
+      <button type="button" data-view="glossary">用語・クイズ</button>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section id="view-home" class="view is-active" aria-labelledby="home-title">
+      <div class="hero card">
+        <p class="eyebrow">みんなで上手くなるVALORANTアプリ</p>
+        <h1 id="home-title">雨雲</h1>
+        <p class="hero-copy">マップと5人の構成から、ランク帯に合わせた評価と作戦を考えられます。用語表とクイズで、初心者さんも少しずつ言葉を覚えられます。</p>
+        <div class="hero-actions">
+          <button class="button primary" type="button" data-view="evaluate">構成を評価する</button>
+          <button class="button" type="button" data-view="strategy">作戦を考える</button>
+          <button class="button" type="button" data-view="glossary">用語を学ぶ</button>
+        </div>
+      </div>
+
+      <div class="grid three">
+        <article class="card feature-card">
+          <span class="feature-icon" aria-hidden="true">☁</span>
+          <h2>構成評価</h2>
+          <p>全13マップ・全30エージェント対応。S〜D評価、強み・弱み、入れ替え候補まで表示します。</p>
+          <button class="text-button" type="button" data-view="evaluate">評価ページへ →</button>
+        </article>
+        <article class="card feature-card">
+          <span class="feature-icon" aria-hidden="true">☂</span>
+          <h2>作戦ページ</h2>
+          <p>マップ、構成、攻守、ランクから3パターンの作戦を提案します。</p>
+          <button class="text-button" type="button" data-view="strategy">作戦ページへ →</button>
+        </article>
+        <article class="card feature-card">
+          <span class="feature-icon" aria-hidden="true">✦</span>
+          <h2>用語表・クイズ</h2>
+          <p>検索できる用語表と、終わりなしの4択クイズでVALORANT用語を覚えられます。</p>
+          <button class="text-button" type="button" data-view="glossary">用語ページへ →</button>
+        </article>
+      </div>
+
+      <div class="grid two">
+        <section class="card" aria-labelledby="updates-title">
+          <h2 id="updates-title">アップデート情報</h2>
+          <ul class="timeline">
+            <li><strong>GitHub Pages版を公開準備中</strong><span>無料で開けるWeb版として、構成評価・作戦・用語学習を移行しました。</span></li>
+            <li><strong>初期版</strong><span>ホーム、構成評価、作戦3パターン、用語表、用語クイズ、要望欄を用意しました。</span></li>
+          </ul>
+        </section>
+        <section class="card" aria-labelledby="roadmap-title">
+          <h2 id="roadmap-title">今後の追加予定</h2>
+          <ul class="check-list">
+            <li>敵構成との相性評価</li>
+            <li>構成や評価結果の保存・共有</li>
+            <li>ラウンド別・戦況別の作戦</li>
+            <li>要望が開発者に届く仕組み</li>
+            <li>評価データの定期見直し</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="card feedback-card" aria-labelledby="feedback-title">
+        <div>
+          <p class="eyebrow">Feedback</p>
+          <h2 id="feedback-title">要望欄</h2>
+          <p>追加してほしいこと、変えてほしいこと、バグなどを書けます。現在は送信先を準備中のため、入力内容をコピーして開発者へ送る形です。コピーしただけではまだ送信されません。</p>
+        </div>
+        <form id="feedback-form">
+          <label for="feedback-name">名前（任意ですが、書いてもらえると助かります）</label>
+          <input id="feedback-name" name="name" type="text" autocomplete="name" placeholder="例：いちのせ">
+          <label for="feedback-category">カテゴリ</label>
+          <select id="feedback-category" name="category">
+            <option>追加してほしい</option>
+            <option>変えてほしい</option>
+            <option>バグ</option>
+            <option>その他</option>
+          </select>
+          <label for="feedback-body">内容</label>
+          <textarea id="feedback-body" name="body" rows="5" required placeholder="例：敵構成との相性も見られるようにしてほしいです"></textarea>
+          <div class="form-actions">
+            <button class="button primary" type="submit">入力内容をコピー</button>
+            <p id="feedback-status" class="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </section>
+
+    <section id="view-evaluate" class="view" aria-labelledby="evaluate-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">Composition</p>
+        <h1 id="evaluate-title">構成評価</h1>
+        <p>マップ、5人のエージェント、現在のランクを選んでください。評価は公式評価ではなく、雨雲の推定です。</p>
+      </div>
+      <div class="card controls-card">
+        <div class="form-grid">
+          <div>
+            <label for="eval-map">マップ</label>
+            <select id="eval-map"></select>
+          </div>
+          <div>
+            <label for="eval-rank">現在のランク</label>
+            <select id="eval-rank"></select>
+          </div>
+        </div>
+        <div id="eval-picker"></div>
+        <div class="action-row">
+          <button id="eval-recommend" class="button" type="button">おすすめで空き枠を埋める</button>
+          <button id="eval-clear" class="button ghost" type="button">選択をクリア</button>
+          <button id="eval-submit" class="button primary" type="button" disabled>評価する</button>
+        </div>
+        <p id="eval-help" class="status" aria-live="polite">あと5人選んでください。</p>
+      </div>
+      <div id="eval-result" aria-live="polite"></div>
+    </section>
+
+    <section id="view-strategy" class="view" aria-labelledby="strategy-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">Strategy</p>
+        <h1 id="strategy-title">作戦ページ</h1>
+        <p>マップ、5人の構成、攻め／守り、ランクから、ランク帯に合わせた作戦を3パターン出します。</p>
+      </div>
+      <div class="card controls-card">
+        <div class="form-grid three-columns">
+          <div>
+            <label for="strategy-map">マップ</label>
+            <select id="strategy-map"></select>
+          </div>
+          <div>
+            <label for="strategy-side">攻守</label>
+            <select id="strategy-side">
+              <option value="attack">攻め</option>
+              <option value="defense">守り</option>
+            </select>
+          </div>
+          <div>
+            <label for="strategy-rank">現在のランク</label>
+            <select id="strategy-rank"></select>
+          </div>
+        </div>
+        <div id="strategy-picker"></div>
+        <div class="action-row">
+          <button id="strategy-recommend" class="button" type="button">おすすめで空き枠を埋める</button>
+          <button id="strategy-clear" class="button ghost" type="button">選択をクリア</button>
+          <button id="strategy-submit" class="button primary" type="button" disabled>作戦を出す</button>
+        </div>
+        <p id="strategy-help" class="status" aria-live="polite">あと5人選んでください。</p>
+      </div>
+      <div id="strategy-result" aria-live="polite"></div>
+    </section>
+
+    <section id="view-glossary" class="view" aria-labelledby="glossary-title" hidden>
+      <div class="page-heading">
+        <p class="eyebrow">Glossary</p>
+        <h1 id="glossary-title">用語表・用語クイズ</h1>
+        <p>言葉の意味を調べたり、4択クイズで覚えたりできます。</p>
+      </div>
+
+      <section class="card quiz-card" aria-labelledby="quiz-title">
+        <div class="quiz-header">
+          <div>
+            <h2 id="quiz-title">用語クイズ</h2>
+            <p>意味を見て、正しい用語を選んでください。問題数は終わりなしです。</p>
+          </div>
+          <div class="quiz-score" aria-live="polite">
+            <span>正解 <strong id="quiz-correct">0</strong></span>
+            <span>連続 <strong id="quiz-streak">0</strong></span>
+          </div>
+        </div>
+        <div id="quiz-area">
+          <button id="quiz-start" class="button primary" type="button">クイズを始める</button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="glossary-list-title">
+        <h2 id="glossary-list-title">用語表</h2>
+        <div class="form-grid">
+          <div>
+            <label for="glossary-search">用語・意味を検索</label>
+            <input id="glossary-search" type="search" placeholder="例：エントリー、スモーク、解除">
+          </div>
+          <div>
+            <label for="glossary-category">カテゴリ</label>
+            <select id="glossary-category">
+              <option value="">すべて</option>
+            </select>
+          </div>
+        </div>
+        <p id="glossary-count" class="status" aria-live="polite"></p>
+        <div id="glossary-list" class="glossary-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>雨雲は非公式のファンアプリです。評価や作戦は雨雲の推定であり、Riot Gamesの公式評価ではありません。</p>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/logic.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="雨雲アイコン">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff3ff"/>
+      <stop offset="1" stop-color="#e7ddff"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9ecff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="112" cy="96" r="34" fill="#ffffff" opacity=".65"/>
+  <circle cx="410" cy="82" r="24" fill="#ffffff" opacity=".55"/>
+  <path d="M145 292c-48 0-82-32-82-74 0-40 31-72 72-76 18-54 66-88 123-88 61 0 111 39 127 93 39 7 67 39 67 78 0 40-34 67-78 67H145z" fill="url(#cloud)"/>
+  <path d="M154 292h218c35 0 62-24 66-55-22 24-52 36-91 36H151c-34 0-62-13-79-36 10 32 40 55 82 55z" fill="#c9dcf5" opacity=".55"/>
+  <g stroke="#67b7e8" stroke-width="22" stroke-linecap="round">
+    <path d="M145 340l-24 58"/>
+    <path d="M235 340l-24 58"/>
+    <path d="M325 340l-24 58"/>
+    <path d="M405 340l-24 58"/>
+  </g>
+  <g stroke="#b7a6e8" stroke-width="18" stroke-linecap="round" opacity=".85">
+    <path d="M190 356l-18 44"/>
+    <path d="M280 356l-18 44"/>
+    <path d="M365 356l-18 44"/>
+  </g>
+</svg>
