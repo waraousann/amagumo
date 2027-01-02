@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amagumo-v2';
+const CACHE_NAME = 'amagumo-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const ASSETS = [
   './assets/data.js',
   './assets/logic.js',
   './assets/app.js',
-  './icon.svg',
+  './icon.svg?v=2',
   './manifest.webmanifest'
 ];
 
